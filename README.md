@@ -12,6 +12,7 @@ Solving DSA problems in JAVA as part of my placement preparation, organized by p
 | [0066-plus-one](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/0268-missing-number) |
+| [0507-perfect-number](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/0509-fibonacci-number) |
 | [0836-rectangle-overlap](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/0836-rectangle-overlap) |
 | [2119-a-number-after-a-double-reversal](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/2119-a-number-after-a-double-reversal) |
