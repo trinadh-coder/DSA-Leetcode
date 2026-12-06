@@ -5,8 +5,6 @@ class Solution {
         while (x != 0) {
             int digit = x % 10;
             x = x / 10;
-
-            // Stop and return 0 if adding `digit` will cross 32-bit int limits
             if (rev > Integer.MAX_VALUE / 10 || (rev == Integer.MAX_VALUE / 10 && digit > 7)) {
                 return 0;
             }
