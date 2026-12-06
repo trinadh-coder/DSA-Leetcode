@@ -7,6 +7,7 @@ Solving DSA problems in JAVA as part of my placement preparation, organized by p
 |  |
 | ------- |
 | [0007-reverse-integer](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/0007-reverse-integer) |
+| [0009-palindrome-number](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/0009-palindrome-number) |
 | [0048-rotate-image](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/0189-rotate-array) |
