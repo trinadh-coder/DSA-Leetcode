@@ -1,19 +1,20 @@
-import java.util.HashMap;
-
 class Solution {
     public int removeDuplicates(int[] nums) {
-        if (nums.length == 0) return 0;
+        HashMap<Integer,Integer> map=new HashMap<>
+();
+int j=0;
+for(int a:nums){
+    int count=map.getOrDefault(a,0)+1;
+    map.put(a,count);
+    if(count==1){
+        nums[j]=a;
+        j++;    }
 
-        HashMap<Integer, Boolean> seen = new HashMap<>();
-        int k = 0;
 
-        for (int num : nums) {
-            if (!seen.containsKey(num)) {
-                seen.put(num, true);
-                nums[k] = num;
-                k++;
-            }
-        }
-        return k;
-    }
+}
+return j;
+
+   }
+   
+   
 }
