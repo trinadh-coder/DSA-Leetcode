@@ -5,9 +5,9 @@ class Solution {
         int ps=0,count=0;
         for(int n:nums){
             ps+=n;
-            int t=ps-k;
-            if(map.containsKey(t)){
-                count+=map.get(t);
+            
+            if(map.containsKey(ps-k)){
+                count+=map.get(ps-k);
             }
             map.put(ps,map.getOrDefault(ps,0)+1);
         }
