@@ -67,6 +67,7 @@ Solving DSA problems in JAVA as part of my placement preparation, organized by p
 | [2078-two-furthest-houses-with-different-colors](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/2078-two-furthest-houses-with-different-colors) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
+| [3005-count-elements-with-maximum-frequency](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/3005-count-elements-with-maximum-frequency) |
 | [3875-construct-uniform-parity-array-i](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/3875-construct-uniform-parity-array-i) |
 | [3903-smallest-stable-index-i](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/3903-smallest-stable-index-i) |
 ## Two Pointers
@@ -151,6 +152,7 @@ Solving DSA problems in JAVA as part of my placement preparation, organized by p
 | [0904-fruit-into-baskets](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/0904-fruit-into-baskets) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/0974-subarray-sums-divisible-by-k) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
+| [3005-count-elements-with-maximum-frequency](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -231,6 +233,7 @@ Solving DSA problems in JAVA as part of my placement preparation, organized by p
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/0169-majority-element) |
+| [3005-count-elements-with-maximum-frequency](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
