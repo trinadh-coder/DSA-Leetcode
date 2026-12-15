@@ -17,6 +17,7 @@ Solving DSA problems in JAVA as part of my placement preparation, organized by p
 | [0836-rectangle-overlap](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/0836-rectangle-overlap) |
 | [2119-a-number-after-a-double-reversal](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/2119-a-number-after-a-double-reversal) |
 | [2235-add-two-integers](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/2235-add-two-integers) |
+| [3411-maximum-subarray-with-equal-products](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3870-count-commas-in-range](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/3875-construct-uniform-parity-array-i) |
@@ -71,6 +72,7 @@ Solving DSA problems in JAVA as part of my placement preparation, organized by p
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2404-most-frequent-even-element](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/2404-most-frequent-even-element) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/3005-count-elements-with-maximum-frequency) |
+| [3411-maximum-subarray-with-equal-products](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3875-construct-uniform-parity-array-i](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/3875-construct-uniform-parity-array-i) |
 | [3903-smallest-stable-index-i](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/3903-smallest-stable-index-i) |
 ## Two Pointers
@@ -233,6 +235,7 @@ Solving DSA problems in JAVA as part of my placement preparation, organized by p
 | [1004-max-consecutive-ones-iii](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/1004-max-consecutive-ones-iii) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [3258-count-substrings-that-satisfy-k-constraint-i](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/3258-count-substrings-that-satisfy-k-constraint-i) |
+| [3411-maximum-subarray-with-equal-products](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Geometry
 |  |
 | ------- |
@@ -259,4 +262,12 @@ Solving DSA problems in JAVA as part of my placement preparation, organized by p
 | ------- |
 | [0048-rotate-image](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/0048-rotate-image) |
 | [0073-set-matrix-zeroes](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/0073-set-matrix-zeroes) |
+## Enumeration
+|  |
+| ------- |
+| [3411-maximum-subarray-with-equal-products](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
+## Number Theory
+|  |
+| ------- |
+| [3411-maximum-subarray-with-equal-products](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
 <!---LeetCode Topics End-->
