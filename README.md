@@ -68,6 +68,7 @@ Solving DSA problems in JAVA as part of my placement preparation, organized by p
 | [1413-minimum-value-to-get-positive-step-by-step-sum](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/1413-minimum-value-to-get-positive-step-by-step-sum) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1480-running-sum-of-1d-array](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/1480-running-sum-of-1d-array) |
+| [1732-find-the-highest-altitude](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/1732-find-the-highest-altitude) |
 | [2016-maximum-difference-between-increasing-elements](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/2016-maximum-difference-between-increasing-elements) |
 | [2078-two-furthest-houses-with-different-colors](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/2078-two-furthest-houses-with-different-colors) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
@@ -185,6 +186,7 @@ Solving DSA problems in JAVA as part of my placement preparation, organized by p
 | [1413-minimum-value-to-get-positive-step-by-step-sum](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/1413-minimum-value-to-get-positive-step-by-step-sum) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1480-running-sum-of-1d-array](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/1480-running-sum-of-1d-array) |
+| [1732-find-the-highest-altitude](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/1732-find-the-highest-altitude) |
 | [3028-ant-on-the-boundary](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/3028-ant-on-the-boundary) |
 | [3903-smallest-stable-index-i](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/3903-smallest-stable-index-i) |
 ## Greedy
