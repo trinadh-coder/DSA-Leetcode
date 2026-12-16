@@ -1,6 +1,6 @@
 class Solution {
     public int pivotIndex(int[] nums) {
-       int n=nums.length;
+      /*  int n=nums.length;
        int presum[]=new int[n];
        presum[0]=nums[0];
        for(int i=1;i<n;i++){
@@ -16,5 +16,22 @@ class Solution {
        if(presum[i]==suffsum[i]) return i;}
 
        return -1;
+       */
+
+        int totalSum = 0;
+        for (int i = 0; i < nums.length; i++) {
+            totalSum += nums[i];
+        }
+
+        int leftSum = 0;
+        for (int i = 0; i < nums.length; i++) {
+            int rightSum = totalSum - leftSum - nums[i];
+            if (leftSum == rightSum) {
+                return i;
+            }
+            leftSum += nums[i];
+        }
+
+        return -1;
     }
 }
