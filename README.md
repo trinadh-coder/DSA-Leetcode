@@ -75,6 +75,7 @@ Solving DSA problems in JAVA as part of my placement preparation, organized by p
 | [2404-most-frequent-even-element](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/2404-most-frequent-even-element) |
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/3005-count-elements-with-maximum-frequency) |
+| [3028-ant-on-the-boundary](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/3028-ant-on-the-boundary) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3875-construct-uniform-parity-array-i](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/3875-construct-uniform-parity-array-i) |
 | [3903-smallest-stable-index-i](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/3903-smallest-stable-index-i) |
@@ -184,6 +185,7 @@ Solving DSA problems in JAVA as part of my placement preparation, organized by p
 | [1413-minimum-value-to-get-positive-step-by-step-sum](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/1413-minimum-value-to-get-positive-step-by-step-sum) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1480-running-sum-of-1d-array](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/1480-running-sum-of-1d-array) |
+| [3028-ant-on-the-boundary](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/3028-ant-on-the-boundary) |
 | [3903-smallest-stable-index-i](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/3903-smallest-stable-index-i) |
 ## Greedy
 |  |
@@ -200,6 +202,7 @@ Solving DSA problems in JAVA as part of my placement preparation, organized by p
 | ------- |
 | [2149-rearrange-array-elements-by-sign](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
+| [3028-ant-on-the-boundary](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/3028-ant-on-the-boundary) |
 | [3498-reverse-degree-of-a-string](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/3498-reverse-degree-of-a-string) |
 ## Dynamic Programming
 |  |
