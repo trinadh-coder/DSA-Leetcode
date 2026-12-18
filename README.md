@@ -34,6 +34,7 @@ Solving DSA problems in JAVA as part of my placement preparation, organized by p
 | [0035-search-insert-position](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/0035-search-insert-position) |
 | [0042-trapping-rain-water](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/0042-trapping-rain-water) |
 | [0048-rotate-image](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/0048-rotate-image) |
+| [0053-maximum-subarray](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/0053-maximum-subarray) |
 | [0066-plus-one](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/0075-sort-colors) |
@@ -212,6 +213,7 @@ Solving DSA problems in JAVA as part of my placement preparation, organized by p
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/0042-trapping-rain-water) |
+| [0053-maximum-subarray](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0509-fibonacci-number](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/0509-fibonacci-number) |
 | [0978-longest-turbulent-subarray](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/0978-longest-turbulent-subarray) |
@@ -262,6 +264,7 @@ Solving DSA problems in JAVA as part of my placement preparation, organized by p
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/0004-median-of-two-sorted-arrays) |
+| [0053-maximum-subarray](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/0169-majority-element) |
 ## Counting
 |  |
