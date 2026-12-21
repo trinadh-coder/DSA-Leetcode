@@ -29,6 +29,7 @@ Solving DSA problems in JAVA as part of my placement preparation, organized by p
 | [0001-two-sum](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/0004-median-of-two-sorted-arrays) |
 | [0011-container-with-most-water](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/0011-container-with-most-water) |
+| [0014-longest-common-prefix](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/0014-longest-common-prefix) |
 | [0015-3sum](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/0016-3sum-closest) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
@@ -142,6 +143,7 @@ Solving DSA problems in JAVA as part of my placement preparation, organized by p
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0013-roman-to-integer](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/0013-roman-to-integer) |
+| [0014-longest-common-prefix](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/0014-longest-common-prefix) |
 | [0125-valid-palindrome](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/0125-valid-palindrome) |
 | [0168-excel-sheet-column-title](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/0168-excel-sheet-column-title) |
 | [0242-valid-anagram](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/0242-valid-anagram) |
@@ -299,4 +301,8 @@ Solving DSA problems in JAVA as part of my placement preparation, organized by p
 |  |
 | ------- |
 | [3411-maximum-subarray-with-equal-products](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
