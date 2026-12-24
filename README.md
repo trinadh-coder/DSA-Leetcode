@@ -23,6 +23,7 @@ Solving DSA problems in JAVA as part of my placement preparation, organized by p
 | [2413-smallest-even-multiple](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/2413-smallest-even-multiple) |
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/2481-minimum-cuts-to-divide-a-circle) |
 | [2525-categorize-box-according-to-criteria](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/2525-categorize-box-according-to-criteria) |
+| [2544-alternating-digit-sum](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/2544-alternating-digit-sum) |
 | [2651-calculate-delayed-arrival-time](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/2651-calculate-delayed-arrival-time) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3870-count-commas-in-range](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/3870-count-commas-in-range) |
