@@ -26,6 +26,7 @@ Solving DSA problems in JAVA as part of my placement preparation, organized by p
 | [2235-add-two-integers](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/2235-add-two-integers) |
 | [2413-smallest-even-multiple](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/2413-smallest-even-multiple) |
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/2481-minimum-cuts-to-divide-a-circle) |
+| [2520-count-the-digits-that-divide-a-number](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [2525-categorize-box-according-to-criteria](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/2525-categorize-box-according-to-criteria) |
 | [2544-alternating-digit-sum](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/2544-alternating-digit-sum) |
 | [2651-calculate-delayed-arrival-time](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/2651-calculate-delayed-arrival-time) |
