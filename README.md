@@ -20,6 +20,7 @@ Solving DSA problems in JAVA as part of my placement preparation, organized by p
 | [0836-rectangle-overlap](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/0836-rectangle-overlap) |
 | [2119-a-number-after-a-double-reversal](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/2119-a-number-after-a-double-reversal) |
 | [2235-add-two-integers](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/2235-add-two-integers) |
+| [2413-smallest-even-multiple](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/2413-smallest-even-multiple) |
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/2481-minimum-cuts-to-divide-a-circle) |
 | [2525-categorize-box-according-to-criteria](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/2525-categorize-box-according-to-criteria) |
 | [2651-calculate-delayed-arrival-time](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/2651-calculate-delayed-arrival-time) |
@@ -309,6 +310,7 @@ Solving DSA problems in JAVA as part of my placement preparation, organized by p
 ## Number Theory
 |  |
 | ------- |
+| [2413-smallest-even-multiple](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/2413-smallest-even-multiple) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Trie
 |  |
