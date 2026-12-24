@@ -19,6 +19,7 @@ Solving DSA problems in JAVA as part of my placement preparation, organized by p
 | [0509-fibonacci-number](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/0509-fibonacci-number) |
 | [0836-rectangle-overlap](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/0836-rectangle-overlap) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
+| [1688-count-of-matches-in-tournament](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/1688-count-of-matches-in-tournament) |
 | [2119-a-number-after-a-double-reversal](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/2119-a-number-after-a-double-reversal) |
 | [2235-add-two-integers](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/2235-add-two-integers) |
 | [2413-smallest-even-multiple](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/2413-smallest-even-multiple) |
@@ -226,6 +227,7 @@ Solving DSA problems in JAVA as part of my placement preparation, organized by p
 ## Simulation
 |  |
 | ------- |
+| [1688-count-of-matches-in-tournament](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/1688-count-of-matches-in-tournament) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [3028-ant-on-the-boundary](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/3028-ant-on-the-boundary) |
