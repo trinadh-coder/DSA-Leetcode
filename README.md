@@ -20,6 +20,7 @@ Solving DSA problems in JAVA as part of my placement preparation, organized by p
 | [0836-rectangle-overlap](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/0836-rectangle-overlap) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1688-count-of-matches-in-tournament](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/1688-count-of-matches-in-tournament) |
+| [1952-three-divisors](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/1952-three-divisors) |
 | [2119-a-number-after-a-double-reversal](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/2119-a-number-after-a-double-reversal) |
 | [2235-add-two-integers](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/2235-add-two-integers) |
 | [2413-smallest-even-multiple](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/2413-smallest-even-multiple) |
@@ -310,10 +311,12 @@ Solving DSA problems in JAVA as part of my placement preparation, organized by p
 ## Enumeration
 |  |
 | ------- |
+| [1952-three-divisors](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/1952-three-divisors) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Number Theory
 |  |
 | ------- |
+| [1952-three-divisors](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/1952-three-divisors) |
 | [2413-smallest-even-multiple](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/2413-smallest-even-multiple) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Trie
@@ -340,4 +343,12 @@ Solving DSA problems in JAVA as part of my placement preparation, organized by p
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/0069-sqrtx) |
+## Prime Factorization
+|  |
+| ------- |
+| [1952-three-divisors](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/1952-three-divisors) |
+## Sieve Theory
+|  |
+| ------- |
+| [1952-three-divisors](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/1952-three-divisors) |
 <!---LeetCode Topics End-->
