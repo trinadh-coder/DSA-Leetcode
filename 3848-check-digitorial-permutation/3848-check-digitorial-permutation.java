@@ -1,20 +1,31 @@
-
-
 class Solution {
-    public boolean isDigitorialPermutation(int n) {
-        int[] fact = {1, 1, 2, 6, 24, 120, 720, 5040, 40320, 362880};
-        String s = String.valueOf(n);
+    private static final int[] FACT = {
+        1, 1, 2, 6, 24, 120, 720, 5040, 40320, 362880
+    };
 
+    public boolean isDigitorialPermutation(int n) {
         int sum = 0;
-        for (char c : s.toCharArray()) {
-            sum += fact[c - '0'];
+        int[] freq = new int[10];
+
+        for (int x = n; x > 0; x /= 10) {
+            int d = x % 10;
+            sum += FACT[d];
+            freq[d]++;
         }
 
-        char[] a = s.toCharArray();
-        char[] b = String.valueOf(sum).toCharArray();
-        Arrays.sort(a);
-        Arrays.sort(b);
+        if (sum == 0) {
+            return false;
+        }
 
-        return Arrays.equals(a, b);
+        for (int x = sum; x > 0; x /= 10) {
+            freq[x % 10]--;
+        }
+
+        for (int count : freq) {
+            if (count != 0) {
+                return false;
+            }
+        }
+        return true;
     }
 }
