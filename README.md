@@ -31,6 +31,7 @@ Solving DSA problems in JAVA as part of my placement preparation, organized by p
 | [2544-alternating-digit-sum](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/2544-alternating-digit-sum) |
 | [2651-calculate-delayed-arrival-time](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/2651-calculate-delayed-arrival-time) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3848-check-digitorial-permutation](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/3848-check-digitorial-permutation) |
 | [3870-count-commas-in-range](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/3875-construct-uniform-parity-array-i) |
@@ -303,6 +304,7 @@ Solving DSA problems in JAVA as part of my placement preparation, organized by p
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [2404-most-frequent-even-element](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/2404-most-frequent-even-element) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/3005-count-elements-with-maximum-frequency) |
+| [3848-check-digitorial-permutation](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/3848-check-digitorial-permutation) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
