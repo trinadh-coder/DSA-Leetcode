@@ -20,6 +20,7 @@ Solving DSA problems in JAVA as part of my placement preparation, organized by p
 | [0509-fibonacci-number](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/0509-fibonacci-number) |
 | [0633-sum-of-square-numbers](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/0633-sum-of-square-numbers) |
 | [0836-rectangle-overlap](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/0836-rectangle-overlap) |
+| [1175-prime-arrangements](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/1175-prime-arrangements) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1518-water-bottles](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/1518-water-bottles) |
 | [1688-count-of-matches-in-tournament](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/1688-count-of-matches-in-tournament) |
@@ -361,9 +362,18 @@ Solving DSA problems in JAVA as part of my placement preparation, organized by p
 ## Sieve Theory
 |  |
 | ------- |
+| [1175-prime-arrangements](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/1175-prime-arrangements) |
 | [1952-three-divisors](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/1952-three-divisors) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
 | [0202-happy-number](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/0202-happy-number) |
+## Primality Test
+|  |
+| ------- |
+| [1175-prime-arrangements](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/1175-prime-arrangements) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [1175-prime-arrangements](https://github.com/trinadh-coder/DSA-Leetcode/tree/master/1175-prime-arrangements) |
 <!---LeetCode Topics End-->
